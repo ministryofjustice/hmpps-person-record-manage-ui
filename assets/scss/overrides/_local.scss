@@ -6,10 +6,6 @@
   @include govuk-responsive-margin(3, 'bottom');
 }
 
-.moj-scrollable-pane {
-  overflow-x: scroll;
-}
-
 #vis {
   @include govuk-responsive-margin(3, 'bottom');
 }

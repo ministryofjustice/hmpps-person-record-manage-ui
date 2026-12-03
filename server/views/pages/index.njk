@@ -185,7 +185,7 @@
         id: "needs-attention-for-review",
         panel: {
           html: '
-            <div class="moj-scrollable-pane">
+<div class="moj-scrollable-pane" role="region" tabindex="0" aria-label="HMCTS management information">
               ' ~ govukTable(needsAttentionTableData) ~ '
             </div>
             ' ~ govukPagination(needsAttentionPagination)
