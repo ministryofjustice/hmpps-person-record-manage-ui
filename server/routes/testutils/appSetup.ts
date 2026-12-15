@@ -6,6 +6,7 @@ import indexRoutes from '../index'
 import clusterRoutes from '../cluster/cluster'
 import searchRoutes from '../search/search'
 import compareRecordsRoutes from '../cluster/compare-records'
+import scoreRoutes from '../cluster/score'
 import nunjucksSetup from '../../utils/nunjucksSetup'
 import errorHandler from '../../errorHandler'
 import type { Services } from '../../services'
@@ -69,6 +70,7 @@ function appSetup(services: Partial<Services>, production: boolean, userSupplier
   app.use(clusterRoutes({ applicationInfo, ...services } as Services))
   app.use(searchRoutes({ applicationInfo, ...services } as Services))
   app.use(compareRecordsRoutes({ applicationInfo, ...services } as Services))
+  app.use(scoreRoutes({ applicationInfo, ...services } as Services))
   app.use((_req, _res, next) => next(new NotFound()))
   app.use(errorHandler(production))
 
