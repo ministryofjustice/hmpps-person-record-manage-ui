@@ -1,4 +1,5 @@
-.govuk.govuk-main-wrapper {
+@use 'govuk-frontend/dist/govuk';
+.govuk-main-wrapper {
   min-height: 600px;
 }
 
@@ -10,11 +11,11 @@
   @include govuk.govuk-responsive-margin(3, 'bottom');
 }
 
-.govuk.govuk-table {
+.govuk-table {
   text-wrap-mode: nowrap;
 }
 
-.govuk.govuk-width-container {
+.govuk-width-container {
   @include govuk.govuk-responsive-margin(5, 'left');
   @include govuk.govuk-responsive-margin(5, 'right');
   max-width: 100%;
