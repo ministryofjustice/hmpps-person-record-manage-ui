@@ -23,6 +23,7 @@ import searchRoutes from './routes/search/search'
 import canonicalRoutes from './routes/canonical/canonical'
 import matchDetailsRoutes from './routes/cluster/match-details'
 import compareRecordsRoutes from './routes/cluster/compare-records'
+import scoreRoutes from './routes/cluster/score'
 
 enum AuthRole {
   ROLE_PERSON_RECORD_MANAGE__ADMIN = 'ROLE_PERSON_RECORD_MANAGE__ADMIN',
@@ -53,6 +54,7 @@ export default function createApp(services: Services): express.Application {
   app.use(compareRecordsRoutes(services))
   app.use(searchRoutes(services))
   app.use(canonicalRoutes(services))
+  app.use(scoreRoutes(services))
 
   app.use((_req, _res, next) => next(createError(404, 'Not found')))
   app.use(errorHandler(process.env.NODE_ENV === 'production'))
