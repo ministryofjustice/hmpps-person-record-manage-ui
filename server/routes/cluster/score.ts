@@ -10,10 +10,11 @@ export default function routes({ auditService, personRecordService }: Services):
     const matchId = req.params.matchId as string
 
     const scores = await personRecordService.getScore(username, matchId)
-    await auditService.logPageView(Page.MATCH_DETAILS, { who: res.locals.user.username, correlationId: req.id })
+    const scoresJson = JSON.stringify(scores)
+    await auditService.logPageView(Page.SCORE, { who: res.locals.user.username, correlationId: req.id })
     return res.render('pages/score', {
       matchId,
-      scores,
+      scoresJson,
     })
   })
   return router
