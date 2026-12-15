@@ -1,13 +1,14 @@
+@use 'govuk-frontend/dist/govuk';
 .govuk-main-wrapper {
   min-height: 600px;
 }
 
 .moj-search {
-  @include govuk-responsive-margin(3, 'bottom');
+  @include govuk.govuk-responsive-margin(3, 'bottom');
 }
 
 #vis {
-  @include govuk-responsive-margin(3, 'bottom');
+  @include govuk.govuk-responsive-margin(3, 'bottom');
 }
 
 .govuk-table {
@@ -15,13 +16,13 @@
 }
 
 .govuk-width-container {
-  @include govuk-responsive-margin(5, 'left');
-  @include govuk-responsive-margin(5, 'right');
+  @include govuk.govuk-responsive-margin(5, 'left');
+  @include govuk.govuk-responsive-margin(5, 'right');
   max-width: 100%;
 }
 
 .inset-information {
-  @include govuk-responsive-margin(0);
+  @include govuk.govuk-responsive-margin(0);
 }
 
 .heading-with-tags {
