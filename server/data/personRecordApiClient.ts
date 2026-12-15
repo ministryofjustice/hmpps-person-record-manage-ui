@@ -7,6 +7,7 @@ import { ClusterDetailResponse, Record, CompareResponse } from './model/clusterD
 import { CanonicalRecordResponse } from './model/canonicalRecordResponse'
 import { EventLogResponse } from './model/eventLogResponse'
 import { MatchDetailsResponse } from './model/matchDetailsResponse'
+import { ScoreResponse } from './model/scoreResponse'
 
 export default class PersonRecordApiClient extends RestClient {
   constructor(authenticationClient: AuthenticationClient) {
@@ -57,6 +58,10 @@ export default class PersonRecordApiClient extends RestClient {
 
   async getMatchDetails(username: string, defendantId: string): Promise<MatchDetailsResponse> {
     return this.get({ path: `/person/commonplatform/${defendantId}/match-details` }, asSystem(username))
+  }
+
+  async getScore(username: string, matchId: string): Promise<ScoreResponse[]> {
+    return this.get({ path: `/admin/score/${matchId}` }, asSystem(username))
   }
 
   private async getCluster(path: string, username: string): Promise<ClusterDetailResponse> {
