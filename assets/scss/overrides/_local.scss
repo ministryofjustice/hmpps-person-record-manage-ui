@@ -1,27 +1,27 @@
-.govuk.guvuk-main-wrapper {
+.govuk.govuk-main-wrapper {
   min-height: 600px;
 }
 
 .moj-search {
-  @include govuk.guvuk-responsive-margin(3, 'bottom');
+  @include govuk.govuk-responsive-margin(3, 'bottom');
 }
 
 #vis {
-  @include govuk.guvuk-responsive-margin(3, 'bottom');
+  @include govuk.govuk-responsive-margin(3, 'bottom');
 }
 
-.govuk.guvuk-table {
+.govuk.govuk-table {
   text-wrap-mode: nowrap;
 }
 
-.govuk.guvuk-width-container {
-  @include govuk.guvuk-responsive-margin(5, 'left');
-  @include govuk.guvuk-responsive-margin(5, 'right');
+.govuk.govuk-width-container {
+  @include govuk.govuk-responsive-margin(5, 'left');
+  @include govuk.govuk-responsive-margin(5, 'right');
   max-width: 100%;
 }
 
 .inset-information {
-  @include govuk.guvuk-responsive-margin(0);
+  @include govuk.govuk-responsive-margin(0);
 }
 
 .heading-with-tags {
