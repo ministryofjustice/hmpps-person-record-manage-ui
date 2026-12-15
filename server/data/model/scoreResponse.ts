@@ -1,7 +1,7 @@
 export interface ScoreResponse {
-  const candidateMatchId: string
-  const candidateMatchProbability: number
-  const candidateMatchWeight: number
-  const candidateShouldJoin: boolean
-  const candidateShouldFracture: boolean
+  candidateMatchId: string
+  candidateMatchProbability: number
+  candidateMatchWeight: number
+  candidateShouldJoin: boolean
+  candidateShouldFracture: boolean
 }
