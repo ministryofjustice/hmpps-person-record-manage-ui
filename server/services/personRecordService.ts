@@ -2,6 +2,7 @@ import { ClustersSummaryResponse } from '../data/model/clustersSummaryResponse'
 import { CanonicalRecordResponse } from '../data/model/canonicalRecordResponse'
 import { ClusterDetailResponse, CompareResponse } from '../data/model/clusterDetailResponse'
 import { MatchDetailsResponse } from '../data/model/matchDetailsResponse'
+import { ScoreResponse } from '../data/model/scoreResponse'
 import PersonRecordApiClient from '../data/personRecordApiClient'
 import { EventLogResponse } from '../data/model/eventLogResponse'
 
@@ -46,5 +47,9 @@ export default class PersonRecordService {
 
   async getMatchDetails(username: string, defendantId: string): Promise<MatchDetailsResponse> {
     return this.personRecordApiClient.getMatchDetails(username, defendantId)
+  }
+
+  async getScore(username: string, matchId: string): Promise<ScoreResponse[]> {
+    return this.personRecordApiClient.getScore(username, matchId)
   }
 }
