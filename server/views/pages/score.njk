@@ -15,6 +15,13 @@
 
   <h1 class="govuk-heading-l heading-with-tags">Score</h1>
 
-  {{ scoresJson }}
+  <h2 class="govuk-heading-m">Match ID: {{ matchId }}</h2>
+  {% if scoreTable.rows | length %}
+    <div class="moj-pane">
+      {{ govukTable(scoreTable) }}
+    </div>
+  {% else %}
+    <p class="govuk-body" id="no-scores">No scores found for this match ID</p>
+  {% endif %}
 
 {% endblock %}
