@@ -6,7 +6,7 @@ describe('buildScoreTable', () => {
       {
         candidate_match_id: 'abc',
         candidate_match_probability: 0.9999123456,
-        candidate_match_weight: 12.345678,
+        candidate_match_weight: 22.345678,
         candidate_should_join: true,
         candidate_should_fracture: false,
       },
@@ -17,7 +17,7 @@ describe('buildScoreTable', () => {
       [
         { text: 'abc' },
         { text: '0.9999123' },
-        { text: '12.3456780' },
+        { text: '22.3456780' },
         { html: '<strong class="govuk-tag govuk-tag--green">Yes</strong>' },
         { html: '<strong class="govuk-tag govuk-tag--red">No</strong>' },
       ],

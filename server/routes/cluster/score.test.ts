@@ -36,7 +36,7 @@ describe('GET /score/:matchId', () => {
       {
         candidate_match_id: 'candidate-1',
         candidate_match_probability: 0.99,
-        candidate_match_weight: 10,
+        candidate_match_weight: 22,
         candidate_should_join: true,
         candidate_should_fracture: false,
       },
