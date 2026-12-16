@@ -37,8 +37,22 @@ describe('GET /cluster/uuid1', () => {
       uuid: 'uuid1',
       status: 'ACTIVE',
       records: [
-        { firstName: 'Jane', middleName: 'Mary', lastName: 'Doe', sourceSystemId: '1234', sourceSystem: 'DELIUS' },
-        { firstName: 'John', middleName: 'Tom', lastName: 'Smith', sourceSystemId: '4321', sourceSystem: 'NOMIS' },
+        {
+          firstName: 'Jane',
+          middleName: 'Mary',
+          lastName: 'Doe',
+          sourceSystemId: '1234',
+          sourceSystem: 'DELIUS',
+          matchId: '6639fd43-aaaa-450a-87be-557bd3bcf48e',
+        },
+        {
+          firstName: 'John',
+          middleName: 'Tom',
+          lastName: 'Smith',
+          sourceSystemId: '4321',
+          sourceSystem: 'NOMIS',
+          matchId: '6639fd43-bbbb-450a-87be-557bd3bcf48e',
+        },
       ],
       clusterSpec: {},
     }
