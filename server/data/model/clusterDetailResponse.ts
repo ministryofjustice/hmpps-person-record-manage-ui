@@ -4,6 +4,7 @@ export interface Record {
   lastName: string
   sourceSystemId: string
   sourceSystem: string
+  matchId: string
 }
 
 export interface ClusterDetailResponse extends CompareResponse {

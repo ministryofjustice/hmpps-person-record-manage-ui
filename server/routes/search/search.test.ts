@@ -26,7 +26,16 @@ afterEach(() => {
 const clusterWithRecords = (uuid: string, sourceSystem: string): ClusterDetailResponse => ({
   uuid,
   status: 'ACTIVE',
-  records: [{ firstName: 'Jane', middleName: 'Mary', lastName: 'Doe', sourceSystemId: '1234', sourceSystem }],
+  records: [
+    {
+      firstName: 'Jane',
+      middleName: 'Mary',
+      lastName: 'Doe',
+      sourceSystemId: '1234',
+      sourceSystem,
+      matchId: '6639fd43-9d01-450a-87be-557bd3bcf48e',
+    },
+  ],
   clusterSpec: {},
 })
 
